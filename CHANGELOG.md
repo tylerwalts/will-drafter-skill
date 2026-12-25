@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.1 — 2026-12-24
+- Add MIT license
+
 ## v1.0.0 — 2026-12-24
 First release as a standalone repo.
 - Mirror-will drafting for couples with a three-scenario plan summary (together, spouse A first, spouse B first)

@@ -31,3 +31,6 @@ Then in any folder, run `claude` and say "help me write a will" (or `/will-draft
 
 ## Contributing a state
 See `references/states/_ADDING_A_STATE.md`. Add a file for your state and share it back.
+
+## License
+MIT. See `LICENSE`. This skill produces drafts, not legal advice.
