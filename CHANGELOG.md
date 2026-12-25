@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0.2 — 2026-12-24
+- Relicense from MIT to **CC BY-SA 4.0**, a better fit for a prose skill, and it keeps adaptations open. v1.0.1 remains available under MIT.
+
 ## v1.0.1 — 2026-12-24
 - Add MIT license
 

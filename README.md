@@ -33,4 +33,8 @@ Then in any folder, run `claude` and say "help me write a will" (or `/will-draft
 See `references/states/_ADDING_A_STATE.md`. Add a file for your state and share it back.
 
 ## License
-MIT. See `LICENSE`. This skill produces drafts, not legal advice.
+© 2026 Tyler Walters. Licensed under [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/). The full text is in `LICENSE`.
+
+You may use, share and adapt this skill, including commercially, as long as you **credit** "will-drafter by Tyler Walters" with a link to this repo, **note your changes**, and **release your adapted version under CC BY-SA 4.0** as well. Wills and other documents you generate with the skill are yours. The license covers the skill itself, not your output.
+
+This skill produces drafts, not legal advice.
