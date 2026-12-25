@@ -1,0 +1,76 @@
+# Planning checks
+
+Run each check against the answers. Raise every one that applies in the plan summary (Step 2) as a one-line issue plus a recommendation.
+
+## 1. The second-death problem (couples, especially without children)
+With simple "everything to my spouse" wills, whichever spouse dies **second** decides where *everything* goes. If that spouse's will (or intestacy) sends it all to their own family, the first spouse's family gets nothing. Many couples don't realize this.
+**Fix options to offer:**
+- **Mirror split:** both wills say "to my spouse; if my spouse doesn't survive me, 50% to my family group and 50% to my spouse's family group." The same split applies no matter who dies first. This is simple and common. Caveat: the survivor can later change their will. Mention that only a trust or a contract makes the split binding, and that both need an attorney.
+- **Contribution split (origin-based):** each family gets what came from its spouse, whoever dies first. Use the formula clause in `will-template.md` (Article 7, Option B). The survivor's will computes the deceased spouse's fraction = A ÷ (A + B), where A is what passed to the survivor at the first death and B is the survivor's own property. Both are valued at the first death, the last moment the two pots can be told apart. The fraction is applied to the survivor's estate as valued at distribution. Each spouse's own special gifts are charged only to their own family's share. This is fairer when the spouses' estates differ a lot. Costs: the survivor must record A and B after the first death (give them a worksheet), and the fraction also applies to anything the survivor saves later. Recommend attorney review, because formula clauses are less common.
+- Show the couple the **dollar outcome for each family in every death order** before they choose (see check 14). A flat 50/50 with unequal special gifts or unequal estates can quietly favor one family.
+- Define each "family group" precisely (e.g., "my siblings A and B in equal shares, with a deceased sibling's share going to their descendants per stirpes").
+
+## 2. Will vs. non-probate assets
+The will does **not** control: joint accounts with right of survivorship, retirement accounts, life insurance, HSAs, or TOD/POD accounts. For many people that's most of their money. For each such asset, compare its named beneficiaries with the will's plan. Any mismatch becomes an action item ("Update 401k contingent beneficiary to ___"). If the plan is a family split, the **contingent** beneficiary designations must carry that split too:
+- **50/50 mirror:** each spouse's contingents carry the combined percentages (e.g., 25/25/25/12.5/12.5).
+- **Contribution split:** each spouse's contingents name **their own family only**. After the first death, the survivor updates their own designations to the computed fraction. Otherwise the personal representative may not have enough probate assets to even things out.
+- Any account that **funds a will gift** must have **no** TOD/POD beneficiary, or the gift fails.
+
+## 3. Spouse left out or left little
+If one spouse's will leaves the other less than everything, check the state's elective share and explain it. A will that ignores the spouse may not hold up, and it signals the couple's plans aren't aligned. Recommend that the two wills be coordinated.
+
+## 4. Simultaneous death
+Require a beneficiary to survive the testator by a set period (30 days is common; 120 hours is the legal default in many states). Without one, a couple dying in the same accident can produce double probate and send assets to the wrong family.
+
+## 5. Every gift has a fallback
+For each beneficiary: what happens if they die first? Don't rely silently on the state's anti-lapse statute. Say it explicitly (per stirpes to descendants, or to the other beneficiaries). Make sure the residuary has an ultimate fallback, such as a charity or "my heirs at law".
+
+## 6. Minors and young adults
+Any gift that could reach someone under 18 (including nieces and nephews through per-stirpes fallbacks) needs a mechanism. Options: a custodian under the state's UTMA (the state file gives the age), or a simple trust in the will that holds the money until a chosen age. Gifts for education should name the trustee, the purpose, the duration, and what happens to leftover funds.
+
+## 7. Ordered and purpose gifts
+If gifts come in a sequence ("first $200K to X, then $25K for Y, then the remainder to Z"), check:
+- The estate could run out. Which gifts get cut first? (Abatement order)
+- Do the gifts happen only if the spouse doesn't survive, or always?
+- Which "estate" is meant: the probate estate only, or including retirement accounts and life insurance? Retirement assets usually pass by beneficiary designation, so "$200K from my estate" may find little cash in probate.
+- Conditions ("only after the ashes are scattered") delay the whole distribution. Recommend a time limit or making the condition non-binding.
+
+## 8. Taxes
+- Federal estate tax applies only to very large estates. Check the current exemption.
+- **State estate tax** can apply far lower (Oregon: $1M per person, not portable to a surviving spouse). If the combined estate including life insurance and retirement accounts is near or above twice the threshold, flag it and recommend an attorney (credit-shelter / bypass trust).
+- Retirement accounts left to non-spouse beneficiaries are generally subject to the 10-year payout rule and income tax. Charities pay no income tax on retirement money, so a charitable gift is better funded from a retirement account than from the will.
+
+## 9. Personal representative
+Is a backup named? Do they live far away? (Some states restrict or complicate out-of-state PRs.) Waive bond? Grant power to sell real property without court order?
+
+## 10. Letter of Wishes split
+Move funeral wishes, memorial requests, and "please" language out of the will. Keep binding provisions binding.
+
+## 11. Execution
+Does the signing plan meet the state's witness and notary rules? Are the witnesses disinterested (they inherit nothing under the will)? Is a self-proving affidavit included?
+
+## 12. Conditional gifts when the estate's size is uncertain
+If the user wants gifts to depend on the market, insurance paying, or home values, convert the "conditions" into estate-size rules rather than conditions about market indexes (those are vague and invite disputes):
+- **Funding account:** pay gifts only from one named account ("my brokerage account at ___, including successor accounts and sale proceeds"). This caps the exposure. It must have no TOD beneficiary.
+- **Fixed amounts as ceilings,** with an explicit **priority order** (abatement), reduced proportionally within a level. Value the account **on the distribution date**.
+- **Trigger:** e.g., gifts apply only if a named life insurance policy actually pays at least $X to the spouse within 12 months (up to 24 if a claim is pending). Warn the user that a trigger makes outcomes depend on the order of death unless the residuary is a contribution split.
+- **Spouse floor:** reduce the gifts so the spouse receives at least $X **from all sources** (will, beneficiary designations, survivorship), valued when received.
+- **Investment authority:** the personal representative may sell or diversify the funding account at any time, without liability for later market changes.
+- Fixed dollar amounts vs. percentages: fixed amounts are predictable for the recipients but swing the spouse's share; percentages scale with the estate but are hard to predict. Ceilings plus a floor give most of both.
+
+## 13. Mirror consistency (couples)
+Run the will articles side by side. Survivorship periods, fallback rules, family-group definitions and personal representative structure should match unless the couple chose otherwise. Note every intentional asymmetry in the plan summary (one spouse has a trigger and the other doesn't, one has larger gifts, and so on).
+
+## 14. Fairness review (couples)
+Before finalizing, compute rough dollar outcomes (today's values, before tax) for each death order: together, spouse A first, spouse B first. Do it with and without any trigger firing. Report:
+- what each spouse inherits from the other, in dollars and as a % of the deceased spouse's estate;
+- each family's total, vs. a 50/50 benchmark and vs. what each spouse contributed;
+- order-of-death swings and structural risks: the survivor can rewrite their will, taxes fall on the residuary, single-stock funding accounts.
+
+Save it as `estate-plan/fairness-report.md` and keep it current when gifts or the residuary change.
+
+## 15. Hygiene
+- Names spelled the same way throughout
+- Percentages sum to 100%
+- No conflicting instructions (e.g., one article says "excluding joint assets" and another distributes "all my assets")
+- No leftover template brackets
