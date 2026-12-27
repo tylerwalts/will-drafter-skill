@@ -16,6 +16,13 @@ The will does **not** control: joint accounts with right of survivorship, retire
 - **Contribution split:** each spouse's contingents name **their own family only**. After the first death, the survivor updates their own designations to the computed fraction. Otherwise the personal representative may not have enough probate assets to even things out.
 - Any account that **funds a will gift** must have **no** TOD/POD beneficiary, or the gift fails.
 
+Check each designation against the actual form (Step 0), not memory, and flag these pitfalls:
+- **Ex-spouse still named.** This is a top-priority action item. Many states' revocation-on-divorce statutes cancel an ex-spouse's designation, but for **employer plans covered by ERISA** (most 401(k)s, 403(b)s, pensions, and employer group life insurance) federal law overrides that, and the plan pays whoever is on the form (*Egelhoff v. Egelhoff*, 2001; *Kennedy v. Plan Administrator*, 2009). Never rely on the divorce decree or the state statute; change the form.
+- **Married, someone else named on a 401(k) or pension.** ERISA plans generally must pay the current spouse unless the spouse waived that right in writing, witnessed by a notary or plan representative. If the plan names anyone else as primary (a child, a sibling, the family split), check that a valid spousal waiver is on file, or the designation may not hold. IRAs aren't covered by this rule, but community property law can give the spouse an interest. **VERIFY** the plan's own rules.
+- **Recently married, form not updated.** An old designation naming a parent or sibling may stay in effect for an IRA or life insurance after a new marriage. In an ERISA plan, it may be overridden in the spouse's favor. Either way, update it.
+- **Nobody named, or everyone named has died.** The account goes to the estate (or the plan's default order). That means probate and, for retirement accounts, usually a faster payout and higher taxes. Name primary and contingent beneficiaries.
+- **Minor named directly.** Insurers and plans won't pay a minor, so a court may need to appoint a conservator. Name a UTMA custodian, or the trust in the will, instead.
+
 ## 3. Spouse left out or left little
 If one spouse's will leaves the other less than everything, check the state's elective share and explain it. A will that ignores the spouse may not hold up, and it signals the couple's plans aren't aligned. Recommend that the two wills be coordinated.
 
@@ -72,7 +79,14 @@ Before finalizing, compute rough dollar outcomes (today's values, before tax) fo
 
 Save it as `estate-plan/fairness-report.md` and keep it current when gifts or the residuary change.
 
-## 15. Hygiene
+## 15. Documents outside the will
+For each item in `action-items.md`:
+- **Financial power of attorney:** recommend one that is **effective immediately** (durable), not "springing" on incapacity. A springing POA usually requires a doctor's letter or court finding before anyone can use it, so it stalls exactly when it's needed, and banks often refuse it. If the user worries about misuse, the fix is choosing a trustworthy agent, or having the attorney hold the signed original until it's needed.
+- Name a backup agent in the POA and the health care directive.
+- Use the state's statutory form if one exists (the state file says so). Many banks also want their own form on file.
+- If a trust exists, check that it is funded: are assets actually titled to it or designated to it? An unfunded trust does nothing. (Trusts are out of scope here; flag it for the attorney.)
+
+## 16. Hygiene
 - Names spelled the same way throughout
 - Percentages sum to 100%
 - No conflicting instructions (e.g., one article says "excluding joint assets" and another distributes "all my assets")

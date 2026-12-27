@@ -17,14 +17,14 @@ Ask in batches of 3–6. Skip what doesn't apply. Record answers in `estate-plan
 - Anyone else: godchildren, close friends, charities
 
 ## C. What you own (rough values are fine; ranges are fine)
-For each asset, ask **how it's titled** and **who it names as beneficiary**. That decides whether the will even controls it.
+For each asset, ask **how it's titled** and **who it names as beneficiary**. That decides whether the will even controls it. Use the documents from Step 0 where you have them; for anything without a document, ask the user to look it up rather than guess. Ask when each designation was last updated, especially after a marriage or divorce.
 - Home or other real estate: whose name(s), how titled (e.g., "tenants by the entirety" or "joint with right of survivorship"), approximate equity
 - Bank accounts: individual or joint? Any POD beneficiaries?
 - Brokerage accounts: individual or joint? Any TOD beneficiaries?
 - Retirement accounts (401k, 403b, IRA, pension, deferred comp): who is the named primary beneficiary? Who is the contingent?
 - Life insurance (including through an employer): primary and contingent beneficiaries
 - HSA: beneficiary
-- Vehicles, valuables, collections, firearms, digital assets (crypto, domain names, photo libraries)
+- Vehicles, valuables, collections, firearms, digital assets (crypto, domain names, photo libraries). For crypto and password managers: where are the access details kept, and does anyone know how to find them? (Never write down the seed phrase or password itself, only where it's kept.)
 - Business interests: should the personal representative keep the business running, or sell or close it?
 - Debts: mortgage, student loans, others
 - Rough total estate, including life insurance and retirement accounts. (This decides estate-tax exposure.)
@@ -55,6 +55,7 @@ For each asset, ask **how it's titled** and **who it names as beneficiary**. Tha
 - Personal messages, stories, and instructions for sentimental items
 
 ## G. Other documents (track as action items)
-- Do you have a durable financial power of attorney? An advance health care directive?
+- Do you have a durable financial power of attorney? An advance health care directive? If so, who is the agent and backup, and does the POA take effect immediately or only on incapacity ("springing")?
+- Do you have a trust? If so, which assets are titled to it?
 - Do you want transfer-on-death designations or a TOD deed to avoid probate?
 - Where will the signed original be stored, and who knows where it is?
