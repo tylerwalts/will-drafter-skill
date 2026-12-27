@@ -23,9 +23,12 @@ If one spouse's will leaves the other less than everything, check the state's el
 Require a beneficiary to survive the testator by a set period (30 days is common; 120 hours is the legal default in many states). Without one, a couple dying in the same accident can produce double probate and send assets to the wrong family.
 
 ## 5. Every gift has a fallback
-For each beneficiary: what happens if they die first? Don't rely silently on the state's anti-lapse statute. Say it explicitly (per stirpes to descendants, or to the other beneficiaries). Make sure the residuary has an ultimate fallback, such as a charity or "my heirs at law".
+For each beneficiary: what happens if they die first? Don't rely silently on the state's anti-lapse statute. Say it explicitly (to descendants, or to the other beneficiaries). When a share passes to descendants, the will says **per stirpes** or **per capita at each generation**, uses the same choice everywhere, and defines only the term it uses. Make sure the residuary has an ultimate fallback, such as a charity or "my heirs at law".
+**Gifts of items:** every gift of a particular item says what happens if the item isn't in the estate at death (sold, replaced, destroyed). Either it lapses, or it carries over to replacement property and unpaid sale, insurance, or condemnation proceeds. Silence leaves it to the state's ademption rules (when a gift of an item fails because the item is gone).
 
 ## 6. Minors and young adults
+**Guardians:** if the testator has, or may have, minor children, the will names a guardian of the person and a backup (Article 2A), and says who manages the children's property. Couples' two wills name the same guardians unless the couple chose otherwise. Gifts to the testator's own minor children still need the trust or custodian mechanism below; a guardian doesn't replace it.
+**Children born or adopted after signing:** if the user could still have or adopt a child, Article 1 says what that child receives. Without it, the state's omitted-child statute may give the child an intestate share and override the plan, or the child may get nothing when the user wanted them included. Check the state file for the rule, including whether "everything to the other parent" is enough.
 Any gift that could reach someone under 18 (including nieces and nephews through per-stirpes fallbacks) needs a mechanism. Options: a custodian under the state's UTMA (the state file gives the age), or a simple trust in the will that holds the money until a chosen age. Gifts for education should name the trustee, the purpose, the duration, and what happens to leftover funds.
 
 ## 7. Ordered and purpose gifts
@@ -41,7 +44,7 @@ If gifts come in a sequence ("first $200K to X, then $25K for Y, then the remain
 - Retirement accounts left to non-spouse beneficiaries are generally subject to the 10-year payout rule and income tax. Charities pay no income tax on retirement money, so a charitable gift is better funded from a retirement account than from the will.
 
 ## 9. Personal representative
-Is a backup named? Do they live far away? (Some states restrict or complicate out-of-state PRs.) Waive bond? Grant power to sell real property without court order?
+Is a backup named? Do they live far away? (Some states restrict or complicate out-of-state PRs.) Waive bond? Does Article 2 grant the powers this estate needs: selling real property without court order, keeping or winding up a business, tax elections, and distributing assets as-is (not just cash)? Drop any power that doesn't apply, such as the business power when there is no business.
 
 ## 10. Letter of Wishes split
 Move funeral wishes, memorial requests, and "please" language out of the will. Keep binding provisions binding.
