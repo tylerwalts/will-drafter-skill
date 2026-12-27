@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2.0 — 2026-12-26
+- **Beneficiary-form pitfalls** (planning check 2): ex-spouse still named (ERISA overrides state divorce-revocation statutes for employer plans), required spousal waiver for 401(k)s and pensions, stale designations after marriage, no beneficiary named, minors named directly
+- **Document-first intake** (Step 0): beneficiary designation printouts, account statements, deeds, and existing POAs and directives in the folder before the interview
+- **Research log**: each law check recorded in `estate-plan/sources.md` with date, source URL, and result; entries older than a year are rechecked
+- **Decisions section** in `answers.md`: each choice with the alternatives and the user's reason
+- **Attorney brief** (`attorney-brief.md`, optional output) to make attorney review a short sign-off
+- **Audit mode**: "audit my plan" reruns all checks without redrafting and reports findings by severity; a fresh-session audit is suggested before signing
+- **Privacy and digital assets**: never record passwords or seed phrases, only where they're kept; one-time note that shared documents go to the AI provider; optional `digital-inventory.md`
+- **Red flags**: serious illness or an urgent will goes to an attorney; blended-family flag names the QTIP trust option
+- **Documents outside the will** (new planning check 15): immediate vs. springing POA, backup agents, statutory forms, unfunded trusts. Hygiene is now check 16.
+
 ## v1.1.0 — 2026-12-26
 - **Guardians** (Article 2A): guardian of the person and of the property for minor children, with backups, optional reasons and upbringing wishes; matching interview questions and planning check 6
 - **After-born and adopted children** (Article 1): three clause options, interview question, and planning check 6, tied to the state's omitted-child statute

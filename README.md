@@ -23,7 +23,10 @@ Then in any folder, run `claude` and say "help me write a will" (or `/will-draft
 **Any other AI:** paste `SKILL.md` as the first message, then paste the files from `references/` when it asks. (This works, but the full skill works better.)
 
 ## Tips
-- Have rough account values handy, and know **who's named as beneficiary** on your 401k, IRA, and life insurance. Those don't follow your will.
+- Before you start, save your **beneficiary designations** (401k, IRA, life insurance, HSA) and a recent statement for each account as PDFs or screenshots in your working folder. Beneficiary forms override your will, and people often misremember who they named, sometimes an ex-spouse.
+- Run it twice: once to draft, then in a fresh session say "audit my estate plan." A second pass, or a different AI model, catches different things.
+- If you'll see an attorney, ask for the **attorney brief**. It turns the review into a short sign-off.
+- Never put passwords or crypto seed phrases in the folder; just note where they're kept. What you share goes to your AI provider, so consider turning off training on your data in its privacy settings.
 - Couples: do it together. The skill checks what happens to each person's family after the second death. It offers a 50/50 mirror split or a contribution split (each family gets what its spouse brought), and can produce a fairness report comparing every death order.
 - Uncertain estate size (stock-heavy, depends on life insurance paying)? Ask for conditional gifts: one funding account, capped amounts in priority order, an optional insurance trigger, and a minimum for the surviving spouse.
 - Your answers are saved to `estate-plan/<name>/answers.md` in your working folder, so updating later is quick.
