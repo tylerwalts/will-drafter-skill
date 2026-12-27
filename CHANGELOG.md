@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.1.0 — 2026-12-26
+- **Guardians** (Article 2A): guardian of the person and of the property for minor children, with backups, optional reasons and upbringing wishes; matching interview questions and planning check 6
+- **After-born and adopted children** (Article 1): three clause options, interview question, and planning check 6, tied to the state's omitted-child statute
+- **Ademption** (Article 5): each gift of an item says whether it lapses or carries over to replacement property and proceeds; interview question and planning check 5
+- **Per stirpes vs. per capita at each generation**: user chooses (with a worked example), template fallbacks take either, and Article 12 defines only the term used
+- **Executor powers** (Article 2): adds investment and retention, business continuation or wind-up, tax elections, in-kind distribution, claim settlement, and hiring advisers; planning check 9 prunes powers that don't apply
+- **Researching a new state** (`_ADDING_A_STATE.md`): adds electronic wills, Uniform Probate Code adoption, witness count, omitted children, ademption, default per-stirpes meaning, guardian terminology, and the probable-cause exception to no-contest clauses
+- Oregon: adds electronic wills, non-UPC status, omitted children (ORS 112.405), ademption, and guardian/conservator notes, all marked **VERIFY**
+- Opening declaration now states sound mind and free will
+
 ## v1.0.2 — 2026-12-24
 - Relicense from MIT to **CC BY-SA 4.0**, a better fit for a prose skill, and it keeps adaptations open. v1.0.1 remains available under MIT.
 
